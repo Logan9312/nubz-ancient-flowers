@@ -2,6 +2,6 @@
   "pack": {
     "description": "Giving the ancient flowers dug up by Sniffers a small, but unique, functionality",
     "min_format": 121,
-    "max_format": 121
+    "max_format": 129
   }
 }
